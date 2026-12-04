@@ -32,6 +32,9 @@ jobs:
       ANIM_WORKERS: "2"
       MAX_DATES: "2"           # two publish dates per run until the 7-day buffer is full
       PYTHONUNBUFFERED: "1"
+      GH_TOKEN: ${{ github.token }}   # re-post routine: keeps final videos for a few days in the "reenvio" release
+      CANAL_NOME: Mindtrap Tales
+      CANAL_CONTEXTO: "the psychology behind everyday decisions, told as short stories."
     steps:
       - uses: actions/checkout@v4
         with:
