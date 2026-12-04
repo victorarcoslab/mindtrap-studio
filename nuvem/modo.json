@@ -1,5 +1,5 @@
 {
  "ativo": true,
- "publicar": false,
- "nota": "Mindtrap Tales. ENSAIO desde 2026-12-04: ativo=true roda as rodadas agendadas, publicar=false = nada vai ao ar (DRY_RUN). Ligar publicar só depois de conferir o ensaio."
+ "publicar": true,
+ "nota": "Mindtrap Tales. NO AR desde 2026-12-04 (ensaio aprovado pelo QA: 5 Shorts + longo de 12-05). publicar=false volta para ensaio."
 }

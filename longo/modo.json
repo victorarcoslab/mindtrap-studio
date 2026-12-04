@@ -1,11 +1,11 @@
 {
  "ativo": true,
- "publicar": false,
+ "publicar": true,
  "motor": "traco",
  "motores_aprovados": [
   "traco"
  ],
  "adiantar_dias": 7,
  "hora_utc": 20,
- "nota": "Mindtrap Tales. ativo=false: rodadas agendadas não fazem nada. publicar=false: nada vai ao YouTube. motor: visual usado (longo/visual.py); só publica se estiver em motores_aprovados. hora_utc: horário de estreia."
+ "nota": "Mindtrap Tales. NO AR desde 2026-12-04 (ensaio aprovado pelo QA: 5 Shorts + longo de 12-05). publicar=false volta para ensaio."
 }
