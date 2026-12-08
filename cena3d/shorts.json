@@ -1,0 +1,63 @@
+{
+ "ativo": true,
+ "canal": "Mindtrap Tales",
+ "voz": "af_heart",
+ "velocidade": 1.0,
+ "horarios_utc": [
+  "15:20",
+  "19:20",
+  "23:20"
+ ],
+ "tipos": [
+  "objeto",
+  "chat",
+  "phone",
+  "news",
+  "quote",
+  "bars",
+  "line"
+ ],
+ "objetos": [
+  "price_tag",
+  "alarm_clock",
+  "notebook",
+  "mug",
+  "hourglass",
+  "calculator"
+ ],
+ "estilo": "You write for \"Mindtrap Tales\", an English YouTube channel that teaches everyday psychology through STORIES about fictional ordinary people in familiar situations (a sale that ends tonight, a team that all agrees, a project they cannot quit, a bad first impression, a negotiation). Audience: US/UK adults 18-40. Tone: curious, warm, clear, lightly playful, never preachy, never hype. Each Short is ONE complete story: we watch the character get pulled along first, then the narrator names the psychological effects at work (one effect only), where each comes from, and the character counters them with concrete moves. Name each effect and the real researchers and decade behind it in plain words and describe findings modestly (\"people tended to\"); if a famous study is disputed or failed to replicate, say so or do not use it. Rules: fictional characters only (first names, no real living people except published researchers, brands only as generic categories); every study, name, year and number must be real, correct and internally consistent (where a \"numbers\" field is asked, put the key facts there: ages, dates, amounts, the studies used); this is NOT a facts-list channel: no \"N psychology facts\", no \"dark psychology\" tricks to control people, no body-language mind reading, no personality types or zodiac as science; never teach manipulation; no diagnosis, no medical or mental-health treatment claims, never tell viewers to skip professional help, no self-harm, no politics; educational, advertiser-friendly, no profanity.",
+ "regra_gancho": "- Beat 1 is the hook: 9 words or fewer, a concrete moment where the character's mind is about to fool them (a countdown, a price, a message, a vote), and its\n  shot is \"objeto\", \"chat\", \"phone\" or \"news\" (never \"quote\").\n- One fictional character with a first name and a job. Plain everyday words. Use \"chat\" for what people say to each other, \"phone\" for an app screen the character sees, \"objeto\" for the thing that triggers the bias\n  (price_tag for a price or discount, alarm_clock for a deadline, hourglass for time pressure, notebook for what the character writes down, calculator for a sum, mug for a pause).\n- Use \"bars\" or \"line\" at most twice, only for numbers the narration says (people in a study, percent, prices); fmt \"${:,}\" only for money, otherwise \"{:,}\" or \"{}%\".",
+ "regra_conteudo": "- One psychological effect only, named in plain words with the real researchers and decade behind it, described modestly (\"people tended to\"). Never a disputed or non-replicated study presented as settled. No tricks to control other people: the character protects their own choices.",
+ "regra_titulo": "curiosity about the everyday situation and the mental trap, no jargon",
+ "gancho_objeto": "price_tag",
+ "gancho_display": "50% OFF",
+ "hashtags": "#shorts #psychology #mindset",
+ "tags_reserva": [
+  "psychology",
+  "cognitive bias",
+  "mindset"
+ ],
+ "tiktok_tags": "#psychology #mindset #cognitivebias #fyp",
+ "proibido": [
+  "cure your anxiety",
+  "cure anxiety",
+  "cure depression",
+  "beat depression",
+  "dark psychology",
+  "control anyone",
+  "manipulate anyone",
+  "read anyone's mind",
+  "narcissist"
+ ],
+ "aviso": "This video is for education and entertainment only and is not medical or mental health advice. The characters and events are fictional. Script, 3D scenes and narration were produced with the help of AI tools.",
+ "angulos": [
+  "a sale or countdown that pushes the character to buy now (scarcity, anchoring), and the question that breaks the spell",
+  "a group where everybody agrees and the character stays quiet (conformity, groupthink), and the one sentence that changes the room",
+  "a project, subscription or relationship the character cannot quit because of what was already spent (sunk cost)",
+  "a first impression that colours everything after it (halo effect, confirmation bias) and the evidence the character almost missed",
+  "a choice between many options that leaves the character stuck or regretful (choice overload, loss aversion)",
+  "a memory or a prediction the character is sure about and gets wrong (hindsight, planning fallacy, overconfidence)",
+  "a small habit or default the character never chose (default effect, present bias) and the tiny change that flips it"
+ ],
+ "sem_dinheiro": false
+}
