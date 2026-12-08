@@ -1,0 +1,327 @@
+{
+ "day": "2026-12-09",
+ "slot": 2,
+ "fps": 24,
+ "total": 64.017,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.54,
+   "spec": {
+    "type": "chat",
+    "title": "TEAM VOTE",
+    "header": "Project Team",
+    "messages": [
+     {
+      "from": "them",
+      "text": "We all agree on Friday deadline."
+     },
+     {
+      "from": "them",
+      "text": "6 votes for Friday!"
+     }
+    ],
+    "banner": "VOTE PASSED",
+    "banner_sub": "Unanimous agreement",
+    "frames": 85,
+    "seed": 43
+   }
+  },
+  {
+   "i": 1,
+   "start": 3.54,
+   "end": 7.741,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "PROJECT NOTES",
+    "name": "Maya",
+    "display": "Deadline impossible",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "SILENT DOUBT",
+      "sub": "Kept thoughts hidden"
+     },
+     {
+      "label": "GROUP PRESSURE",
+      "sub": "6 people agreed"
+     }
+    ],
+    "frames": 101,
+    "seed": 44
+   }
+  },
+  {
+   "i": 2,
+   "start": 7.741,
+   "end": 12.182,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "WHEN ALL AGREE",
+     "YOUR BRAIN",
+     "DOUBTS ITSELF"
+    ],
+    "highlight": "DOUBTS",
+    "frames": 107,
+    "seed": 43
+   }
+  },
+  {
+   "i": 3,
+   "start": 12.182,
+   "end": 18.526,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "1951 STUDY",
+      "CONFORMITY IN",
+      "GROUPS EXPOSED"
+     ],
+     "circle": "CONFORMITY",
+     "sub": "Solomon Asch research on group pressure"
+    },
+    "frames": 152,
+    "seed": 43
+   }
+  },
+  {
+   "i": 4,
+   "start": 18.526,
+   "end": 23.294,
+   "spec": {
+    "type": "phone",
+    "title": "ASCH STUDY",
+    "header": "Solo Testing",
+    "big_label": "Solo Error Rate",
+    "big_value": "1%",
+    "rows": [
+     {
+      "label": "Accuracy",
+      "value": "99%"
+     },
+     {
+      "label": "Error Rate",
+      "value": "1%"
+     }
+    ],
+    "banner": "SOLO RESULTS",
+    "banner_sub": "Near perfect accuracy",
+    "frames": 114,
+    "seed": 43
+   }
+  },
+  {
+   "i": 5,
+   "start": 23.294,
+   "end": 28.696,
+   "spec": {
+    "type": "bars",
+    "title": "WRONG ANSWERS\nIN GROUPS",
+    "subtitle": "Asch 1951 Experiment",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "Alone",
+      "value": 1.0
+     },
+     {
+      "label": "Group",
+      "value": 37.0
+     }
+    ],
+    "hero": 1,
+    "frames": 130,
+    "seed": 43
+   }
+  },
+  {
+   "i": 6,
+   "start": 28.696,
+   "end": 32.523,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "WE CONFORM TO",
+     "AVOID STANDING",
+     "OUT ALONE"
+    ],
+    "highlight": "CONFORM",
+    "frames": 92,
+    "seed": 43
+   }
+  },
+  {
+   "i": 7,
+   "start": 32.523,
+   "end": 37.927,
+   "spec": {
+    "type": "bars",
+    "title": "ERROR RATES\nWITH DISSENT",
+    "subtitle": "1 Dissenter Impact",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "Alone",
+      "value": 1.0
+     },
+     {
+      "label": "Group",
+      "value": 37.0
+     },
+     {
+      "label": "1 Ally",
+      "value": 5.0
+     }
+    ],
+    "hero": 2,
+    "frames": 130,
+    "seed": 43
+   }
+  },
+  {
+   "i": 8,
+   "start": 37.927,
+   "end": 42.408,
+   "spec": {
+    "type": "objeto",
+    "object": "mug",
+    "title": "COFFEE BREAK",
+    "name": "Maya",
+    "display": "Speak Up",
+    "fill": 0.7,
+    "callouts": [
+     {
+      "label": "HONEST VOICE",
+      "sub": "Lowers room pressure"
+     },
+     {
+      "label": "PERMIT",
+      "sub": "Allows honest feedback"
+     }
+    ],
+    "frames": 108,
+    "seed": 51
+   }
+  },
+  {
+   "i": 9,
+   "start": 42.408,
+   "end": 46.748,
+   "spec": {
+    "type": "chat",
+    "title": "TEAM CHAT",
+    "header": "Maya",
+    "messages": [
+     {
+      "from": "me",
+      "text": "Does anyone see hidden risks here?"
+     },
+     {
+      "from": "them",
+      "text": "Actually yes, I had doubts!"
+     }
+    ],
+    "banner": "NEW MESSAGE",
+    "banner_sub": "Sam replied to Maya",
+    "frames": 104,
+    "seed": 43
+   }
+  },
+  {
+   "i": 10,
+   "start": 46.748,
+   "end": 51.239,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "PROJECT TIME",
+    "name": "Deadline",
+    "display": "Reset",
+    "fill": 0.4,
+    "callouts": [
+     {
+      "label": "3 COLLEAGUES",
+      "sub": "Admitted hidden doubts"
+     },
+     {
+      "label": "SILENCE BROKEN",
+      "sub": "Unanimous spell ends"
+     }
+    ],
+    "frames": 108,
+    "seed": 53
+   }
+  },
+  {
+   "i": 11,
+   "start": 51.239,
+   "end": 55.631,
+   "spec": {
+    "type": "phone",
+    "title": "PROJECT APP",
+    "header": "Schedule Fix",
+    "big_label": "Time Saved",
+    "big_value": "2 Weeks",
+    "rows": [
+     {
+      "label": "Saved Effort",
+      "value": "2 Weeks"
+     },
+     {
+      "label": "Status",
+      "value": "Realistic"
+     }
+    ],
+    "banner": "TIMELINE UPDATED",
+    "banner_sub": "Saved 2 weeks of rework",
+    "frames": 105,
+    "seed": 43
+   }
+  },
+  {
+   "i": 12,
+   "start": 55.631,
+   "end": 59.254,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "MEETING TIME",
+    "name": "Maya",
+    "display": "2:00",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "1 QUESTION",
+      "sub": "Simple call to pause"
+     },
+     {
+      "label": "BREAK TRAP",
+      "sub": "Opens honest talk"
+     }
+    ],
+    "frames": 87,
+    "seed": 55
+   }
+  },
+  {
+   "i": 13,
+   "start": 59.254,
+   "end": 64.017,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "ONE QUESTION",
+     "BREAKS THE",
+     "SILENT TRAP"
+    ],
+    "highlight": "QUESTION",
+    "frames": 114,
+    "seed": 43
+   }
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "day": "2026-12-09",
+ "slot": 3,
+ "fps": 24,
+ "total": 63.278,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.008,
+   "spec": {
+    "type": "phone",
+    "title": "Leo's Banking",
+    "header": "Transactions",
+    "big_label": "Monthly Fee",
+    "big_value": "$45",
+    "rows": [
+     {
+      "label": "Design App",
+      "value": "-$45"
+     },
+     {
+      "label": "Coffee Shop",
+      "value": "-$6"
+     }
+    ],
+    "banner": "New Charge",
+    "banner_sub": "Payment processed today",
+    "frames": 120,
+    "seed": 167
+   }
+  },
+  {
+   "i": 1,
+   "start": 5.008,
+   "end": 8.659,
+   "spec": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "Annual Waste",
+    "name": "Leo",
+    "display": "540",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "$45/month",
+      "sub": "Recurring fee"
+     },
+     {
+      "label": "12 months",
+      "sub": "Total duration"
+     }
+    ],
+    "frames": 88,
+    "seed": 168
+   }
+  },
+  {
+   "i": 2,
+   "start": 8.659,
+   "end": 13.197,
+   "spec": {
+    "type": "bars",
+    "title": "TOTAL SPENT",
+    "subtitle": "Over 12 months",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "Monthly",
+      "value": 45.0
+     },
+     {
+      "label": "Yearly",
+      "value": 540.0
+     }
+    ],
+    "hero": 1,
+    "frames": 109,
+    "seed": 167
+   }
+  },
+  {
+   "i": 3,
+   "start": 13.197,
+   "end": 16.428,
+   "spec": {
+    "type": "chat",
+    "title": "Internal Monologue",
+    "header": "Leo",
+    "messages": [
+     {
+      "from": "me",
+      "text": "I should cancel this..."
+     },
+     {
+      "from": "me",
+      "text": "But I've already spent $540."
+     }
+    ],
+    "banner": "Reminder",
+    "banner_sub": "Charge due tomorrow",
+    "frames": 78,
+    "seed": 167
+   }
+  },
+  {
+   "i": 4,
+   "start": 16.428,
+   "end": 18.766,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "THE SUNK",
+     "COST EFFECT"
+    ],
+    "highlight": "SUNK",
+    "frames": 56,
+    "seed": 167
+   }
+  },
+  {
+   "i": 5,
+   "start": 18.766,
+   "end": 24.077,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "1985 STUDY",
+      "THE SUNK",
+      "COST TRAP"
+     ],
+     "circle": "TRAP",
+     "sub": "How past investments blind us to better choices today."
+    },
+    "frames": 127,
+    "seed": 167
+   }
+  },
+  {
+   "i": 6,
+   "start": 24.077,
+   "end": 29.62,
+   "spec": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "Study Options",
+    "name": "Michigan",
+    "display": "$100",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Option A",
+      "sub": "$100 Michigan"
+     },
+     {
+      "label": "Option B",
+      "sub": "$50 Wisconsin"
+     }
+    ],
+    "frames": 133,
+    "seed": 173
+   }
+  },
+  {
+   "i": 7,
+   "start": 29.62,
+   "end": 34.242,
+   "spec": {
+    "type": "phone",
+    "title": "Study Details",
+    "header": "Trip Choice",
+    "big_label": "Value",
+    "big_value": "$50",
+    "rows": [
+     {
+      "label": "Wisconsin",
+      "value": "$50"
+     },
+     {
+      "label": "Michigan",
+      "value": "$100"
+     }
+    ],
+    "banner": "Selection Needed",
+    "banner_sub": "Which one will you attend?",
+    "frames": 111,
+    "seed": 167
+   }
+  },
+  {
+   "i": 8,
+   "start": 34.242,
+   "end": 41.315,
+   "spec": {
+    "type": "bars",
+    "title": "STUDY RESULTS",
+    "subtitle": "Trip Selection",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "Better",
+      "value": 46.0
+     },
+     {
+      "label": "$100",
+      "value": 54.0
+     }
+    ],
+    "hero": 1,
+    "frames": 170,
+    "seed": 167
+   }
+  },
+  {
+   "i": 9,
+   "start": 41.315,
+   "end": 45.897,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "EXPENSIVE",
+      "BUT WORSE",
+      "DECISIONS"
+     ],
+     "circle": "EXPENSIVE",
+     "sub": "People prioritize money already spent over future enjoyment."
+    },
+    "frames": 110,
+    "seed": 167
+   }
+  },
+  {
+   "i": 10,
+   "start": 45.897,
+   "end": 51.028,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "Sunk Costs",
+    "name": "Leo",
+    "display": "$540",
+    "fill": 0.1,
+    "callouts": [
+     {
+      "label": "The Past",
+      "sub": "$540 already gone"
+     },
+     {
+      "label": "The Future",
+      "sub": "Money saved"
+     }
+    ],
+    "frames": 123,
+    "seed": 177
+   }
+  },
+  {
+   "i": 11,
+   "start": 51.028,
+   "end": 54.856,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "WOULD I PAY",
+     "FOR THIS",
+     "TODAY?"
+    ],
+    "highlight": "TODAY",
+    "frames": 92,
+    "seed": 167
+   }
+  },
+  {
+   "i": 12,
+   "start": 54.856,
+   "end": 58.541,
+   "spec": {
+    "type": "phone",
+    "title": "Settings",
+    "header": "Subscription",
+    "big_label": "Status",
+    "big_value": "OFF",
+    "rows": [
+     {
+      "label": "Monthly",
+      "value": "Canceled"
+     }
+    ],
+    "banner": "Subscription",
+    "banner_sub": "Canceled successfully",
+    "frames": 88,
+    "seed": 167
+   }
+  },
+  {
+   "i": 13,
+   "start": 58.541,
+   "end": 63.278,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "DON'T HONOR",
+     "A MISTAKE",
+     "FOR TOO LONG"
+    ],
+    "highlight": "MISTAKE",
+    "frames": 114,
+    "seed": 167
+   }
+  }
+ ]
+}

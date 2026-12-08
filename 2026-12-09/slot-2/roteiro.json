@@ -1,0 +1,287 @@
+{
+ "topic": "The Asch Conformity Effect and the power of one dissenting voice in groups",
+ "title": "Why You Stay Silent in Meetings (And How to Fix It)",
+ "character": "Maya, software designer",
+ "retention_devices": "The peak occurs at Beat 8 with the dramatic drop from 37% to 5% error rate when a single dissenter speaks, and Beat 12 when Maya's single question saves 2 weeks of work. Re-hooks open at Beat 3 (doubt mechanism), Beat 8 (the dissent key), and Beat 10 (Maya taking action).",
+ "beats": [
+  {
+   "say": "Maya watched 6 of her teammates vote for a flawed deadline.",
+   "emotion": "suspense",
+   "shot": {
+    "type": "chat",
+    "title": "TEAM VOTE",
+    "header": "Project Team",
+    "messages": [
+     {
+      "from": "them",
+      "text": "We all agree on Friday deadline."
+     },
+     {
+      "from": "them",
+      "text": "6 votes for Friday!"
+     }
+    ],
+    "banner": "VOTE PASSED",
+    "banner_sub": "Unanimous agreement"
+   }
+  },
+  {
+   "say": "She knew the schedule was completely impossible, but she stayed silent.",
+   "emotion": "anxiety",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "PROJECT NOTES",
+    "name": "Maya",
+    "display": "Deadline impossible",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "SILENT DOUBT",
+      "sub": "Kept thoughts hidden"
+     },
+     {
+      "label": "GROUP PRESSURE",
+      "sub": "6 people agreed"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When everyone else agrees, your brain starts doubting its own perception.",
+   "emotion": "curiosity",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "WHEN ALL AGREE",
+     "YOUR BRAIN",
+     "DOUBTS ITSELF"
+    ],
+    "highlight": "DOUBTS"
+   }
+  },
+  {
+   "say": "Psychologist Solomon Asch explored this classic conformity effect back in 1951.",
+   "emotion": "insight",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "1951 STUDY",
+      "CONFORMITY IN",
+      "GROUPS EXPOSED"
+     ],
+     "circle": "CONFORMITY",
+     "sub": "Solomon Asch research on group pressure"
+    }
+   }
+  },
+  {
+   "say": "When tested alone, people made wrong choices under 1% of trials.",
+   "emotion": "wonder",
+   "shot": {
+    "type": "phone",
+    "title": "ASCH STUDY",
+    "header": "Solo Testing",
+    "big_label": "Solo Error Rate",
+    "big_value": "1%",
+    "rows": [
+     {
+      "label": "Accuracy",
+      "value": "99%"
+     },
+     {
+      "label": "Error Rate",
+      "value": "1%"
+     }
+    ],
+    "banner": "SOLO RESULTS",
+    "banner_sub": "Near perfect accuracy"
+   }
+  },
+  {
+   "say": "But inside a unanimous group, wrong answers suddenly jumped to 37%.",
+   "emotion": "shock",
+   "shot": {
+    "type": "bars",
+    "title": "WRONG ANSWERS\nIN GROUPS",
+    "subtitle": "Asch 1951 Experiment",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "Alone",
+      "value": 1.0
+     },
+     {
+      "label": "Group",
+      "value": 37.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Most people went along with the group just to avoid standing out.",
+   "emotion": "empathy",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "WE CONFORM TO",
+     "AVOID STANDING",
+     "OUT ALONE"
+    ],
+    "highlight": "CONFORM"
+   }
+  },
+  {
+   "say": "Yet when 1 single person dissented, wrong answers plunged down to 5%.",
+   "emotion": "relief",
+   "shot": {
+    "type": "bars",
+    "title": "ERROR RATES\nWITH DISSENT",
+    "subtitle": "1 Dissenter Impact",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "Alone",
+      "value": 1.0
+     },
+     {
+      "label": "Group",
+      "value": 37.0
+     },
+     {
+      "label": "1 Ally",
+      "value": 5.0
+     }
+    ],
+    "hero": 2
+   }
+  },
+  {
+   "say": "A single honest voice gives everyone else permission to speak their mind.",
+   "emotion": "hope",
+   "shot": {
+    "type": "objeto",
+    "object": "mug",
+    "title": "COFFEE BREAK",
+    "name": "Maya",
+    "display": "Speak Up",
+    "fill": 0.7,
+    "callouts": [
+     {
+      "label": "HONEST VOICE",
+      "sub": "Lowers room pressure"
+     },
+     {
+      "label": "PERMIT",
+      "sub": "Allows honest feedback"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So Maya asked 1 calm question: does anyone see hidden risks here?",
+   "emotion": "courage",
+   "shot": {
+    "type": "chat",
+    "title": "TEAM CHAT",
+    "header": "Maya",
+    "messages": [
+     {
+      "from": "me",
+      "text": "Does anyone see hidden risks here?"
+     },
+     {
+      "from": "them",
+      "text": "Actually yes, I had doubts!"
+     }
+    ],
+    "banner": "NEW MESSAGE",
+    "banner_sub": "Sam replied to Maya"
+   }
+  },
+  {
+   "say": "Instantly, 3 colleagues admitted that they also shared her major doubts.",
+   "emotion": "triumph",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "PROJECT TIME",
+    "name": "Deadline",
+    "display": "Reset",
+    "fill": 0.4,
+    "callouts": [
+     {
+      "label": "3 COLLEAGUES",
+      "sub": "Admitted hidden doubts"
+     },
+     {
+      "label": "SILENCE BROKEN",
+      "sub": "Unanimous spell ends"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That simple question saved the team 2 full weeks of wasted effort.",
+   "emotion": "satisfaction",
+   "shot": {
+    "type": "phone",
+    "title": "PROJECT APP",
+    "header": "Schedule Fix",
+    "big_label": "Time Saved",
+    "big_value": "2 Weeks",
+    "rows": [
+     {
+      "label": "Saved Effort",
+      "value": "2 Weeks"
+     },
+     {
+      "label": "Status",
+      "value": "Realistic"
+     }
+    ],
+    "banner": "TIMELINE UPDATED",
+    "banner_sub": "Saved 2 weeks of rework"
+   }
+  },
+  {
+   "say": "You do not need to argue with the room, just ask 1 question.",
+   "emotion": "empowerment",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "MEETING TIME",
+    "name": "Maya",
+    "display": "2:00",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "1 QUESTION",
+      "sub": "Simple call to pause"
+     },
+     {
+      "label": "BREAK TRAP",
+      "sub": "Opens honest talk"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One quiet question can break the room's silent trap forever.",
+   "emotion": "inspiration",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "ONE QUESTION",
+     "BREAKS THE",
+     "SILENT TRAP"
+    ],
+    "highlight": "QUESTION"
+   }
+  }
+ ],
+ "words": 160,
+ "angulo": "a group where everybody agrees and the character stays quiet (conformity, groupthink), and the one sentence that changes the room"
+}

@@ -1,145 +1,154 @@
 {
- "topic": "The Scarcity Effect and impulse buying timers",
- "title": "Why Countdown Timers Force You to Overspend",
- "character": "Mark, video editor",
- "retention_devices": "Peak is Beat 10 (the cookie experiment revelation). Re-hooks open at Beat 6 (naming the Scarcity Effect) and Beat 13 (the grounding anti-scarcity question).",
+ "topic": "Scarcity Effect and Countdown Timers",
+ "title": "The Countdown Trick That Tricks Your Brain",
+ "character": "Dan, graphic designer",
+ "retention_devices": "Peak is Beat 9 showing how scarcity altered perceived cookie desirability in Worchel's 1975 study. Re-hooks open at Beat 4 with the stock banner, Beat 6 with the 1975 experiment, and Beat 11 with the spell-breaking question.",
  "beats": [
   {
-   "say": "Mark had five minutes to claim a software discount.",
-   "emotion": "tension",
+   "say": "Dan sees a $200 course with 3 minutes left.",
+   "emotion": "tense",
+   "shot": {
+    "type": "phone",
+    "title": "DEAL ENDS SOON",
+    "header": "Course Store",
+    "big_label": "PRICE",
+    "big_value": "$200",
+    "rows": [
+     {
+      "label": "Time Left",
+      "value": "3 mins"
+     },
+     {
+      "label": "Price",
+      "value": "$200"
+     }
+    ],
+    "banner": "Flash Sale",
+    "banner_sub": "Ends in 3 minutes"
+   }
+  },
+  {
+   "say": "His heart races fast, deeply worried he will miss out forever.",
+   "emotion": "anxious",
    "shot": {
     "type": "objeto",
     "object": "alarm_clock",
-    "title": "FLASH SALE",
-    "name": "Mark",
-    "display": "04:59",
+    "title": "COUNTDOWN",
+    "name": "Dan",
+    "display": "0:03",
     "fill": 0.2,
     "callouts": [
      {
-      "label": "Countdown",
-      "sub": "5 minutes left"
+      "label": "FLASH SALE",
+      "sub": "Ends in 3 minutes"
      },
      {
-      "label": "Software",
-      "sub": "Pro License"
+      "label": "COUNTDOWN",
+      "sub": "Time running out"
      }
     ]
    }
   },
   {
-   "say": "The glowing website banner flashed that only two licenses remained.",
-   "emotion": "urgency",
-   "shot": {
-    "type": "phone",
-    "title": "CHECKOUT",
-    "header": "License Store",
-    "big_label": "Remaining",
-    "big_value": "2 Left",
-    "rows": [
-     {
-      "label": "Regular Price",
-      "value": "$700"
-     },
-     {
-      "label": "Discount Price",
-      "value": "$299"
-     }
-    ],
-    "banner": "LOW STOCK ALERT",
-    "banner_sub": "Only 2 items remaining"
-   }
-  },
-  {
-   "say": "His heart raced as he reached quickly for his credit card.",
-   "emotion": "anxiety",
+   "say": "So Dan hovers right over the buy button, ready to pay instantly.",
+   "emotion": "urgent",
    "shot": {
     "type": "chat",
-    "title": "WORK CHAT",
-    "header": "Mark",
+    "title": "SAVINGS ALERT",
+    "header": "Course Store",
     "messages": [
      {
       "from": "them",
-      "text": "Did you grab the sale before timer ends?"
+      "text": "Sale ends in 3 minutes at $200!"
      },
      {
       "from": "me",
-      "text": "About to pay right now!"
+      "text": "Wait, should I buy now?"
      }
     ],
-    "banner": "REMINDER",
-    "banner_sub": "Cart expires in 3 mins"
+    "banner": "Cart Pending",
+    "banner_sub": "Reserved for 3 minutes"
    }
   },
   {
-   "say": "Mark did not even need any new editing software this month.",
-   "emotion": "realization",
-   "shot": {
-    "type": "objeto",
-    "object": "price_tag",
-    "title": "CHECKOUT ITEM",
-    "name": "Mark",
-    "display": "$299",
-    "fill": 0.5,
-    "callouts": [
-     {
-      "label": "Item",
-      "sub": "Video Suite"
-     },
-     {
-      "label": "Status",
-      "sub": "Unneeded Tool"
-     }
-    ]
-   }
-  },
-  {
-   "say": "But that ticking clock made the deal feel impossible to resist.",
-   "emotion": "frustration",
-   "shot": {
-    "type": "quote",
-    "lines": [
-     "TICKING CLOCK",
-     "FEELS URGENT"
-    ],
-    "highlight": "URGENT"
-   }
-  },
-  {
-   "say": "Psychologists call this sudden urge to buy the Scarcity Effect.",
-   "emotion": "curiosity",
+   "say": "But a flashy banner pops up claiming only 2 spots remain.",
+   "emotion": "suspicious",
    "shot": {
     "type": "news",
     "paper": {
      "headline": [
-      "SCARCITY",
-      "SUDDEN VALUE",
-      "IN BUYER MIND"
+      "LIMITED STOCK",
+      "DEAL EXPIRES",
+      "ACT TODAY"
      ],
-     "circle": "SUDDEN VALUE",
-     "sub": "1970s Social Psychology Findings"
+     "circle": "LIMITED",
+     "sub": "Urgent countdown timers trigger immediate buying decisions."
     }
    }
   },
   {
-   "say": "In 1975, researcher Stephen Worchel studied this precise mental trap.",
-   "emotion": "interest",
+   "say": "This sudden urgent panic is known as the Scarcity Effect.",
+   "emotion": "curious",
    "shot": {
     "type": "quote",
     "lines": [
-     "STEPHEN WORCHEL",
-     "1975 STUDY"
+     "THE SCARCITY",
+     "EFFECT"
     ],
-    "highlight": "1975"
+    "highlight": "SCARCITY"
    }
   },
   {
-   "say": "One jar held ten cookies, while the second jar held two.",
-   "emotion": "intrigue",
+   "say": "In 1975, psychologist Stephen Worchel led a classic study on perception.",
+   "emotion": "educational",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "RESEARCH",
+    "name": "1975 Study",
+    "display": "Stephen Worchel",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "YEAR",
+      "sub": "1975"
+     },
+     {
+      "label": "LEAD AUTHOR",
+      "sub": "Stephen Worchel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Researchers presented participants with two identical glass jars of fresh cookies.",
+   "emotion": "focused",
+   "shot": {
+    "type": "chat",
+    "title": "1975 STUDY",
+    "header": "Researchers",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Here are two identical jars of cookies."
+     },
+     {
+      "from": "me",
+      "text": "What is inside them?"
+     }
+    ],
+    "banner": "Experiment",
+    "banner_sub": "Testing perceived value"
+   }
+  },
+  {
+   "say": "One jar contained 10 cookies, while the other contained only 2.",
+   "emotion": "neutral",
    "shot": {
     "type": "bars",
-    "title": "COOKIE JAR\nQTY",
-    "subtitle": "Items available in experiment",
-    "fmt": "{:,}",
+    "title": "COOKIES IN JAR\nSTUDY",
+    "subtitle": "Number of cookies per jar",
+    "fmt": "${:,}",
     "items": [
      {
       "label": "Jar A",
@@ -154,138 +163,119 @@
    }
   },
   {
-   "say": "Ratings of cookie desirability jumped from five to eight points.",
-   "emotion": "surprise",
-   "shot": {
-    "type": "line",
-    "title": "COOKIE RATING",
-    "subtitle": "Perceived quality score out of",
-    "fmt": "{:,}",
-    "points": [
-     5.0,
-     6.0,
-     7.0,
-     8.0
-    ],
-    "x_labels": [
-     "10 Jar",
-     "2 Jar"
-    ]
-   }
-  },
-  {
-   "say": "Yet both glass jars contained the exact same sweet treat.",
-   "emotion": "amusement",
-   "shot": {
-    "type": "news",
-    "paper": {
-     "headline": [
-      "EXACT SAME",
-      "COOKIES IN",
-      "BOTH JARS"
-     ],
-     "circle": "EXACT SAME",
-     "sub": "Only perceived availability changed rating"
-    }
-   }
-  },
-  {
-   "say": "Artificial deadlines trick our brain into confusing urgency with worth.",
-   "emotion": "clarity",
+   "say": "People tended to rate cookies from the jar of 2 as far more desirable.",
+   "emotion": "surprised",
    "shot": {
     "type": "objeto",
-    "object": "notebook",
-    "title": "BRAIN TRAP",
-    "name": "Mark",
-    "display": "Urgency = Worth?",
-    "fill": 0.5,
+    "object": "hourglass",
+    "title": "DESIRABILITY",
+    "name": "Scarcity",
+    "display": "2 vs 10",
+    "fill": 0.2,
     "callouts": [
      {
-      "label": "Trigger",
-      "sub": "Countdown Timer"
+      "label": "JAR OF 2",
+      "sub": "Rated more desirable"
      },
      {
-      "label": "Illusion",
-      "sub": "High Value"
+      "label": "JAR OF 10",
+      "sub": "Rated less desirable"
      }
     ]
    }
   },
   {
-   "say": "Mark paused and asked himself one simple, grounding question.",
-   "emotion": "focus",
+   "say": "When items seem scarce, our brains easily mistake rare supply for high quality.",
+   "emotion": "revelation",
    "shot": {
-    "type": "chat",
-    "title": "PAUSE & THINK",
-    "header": "Mark",
-    "messages": [
+    "type": "phone",
+    "title": "BRAIN TRAP",
+    "header": "Perception",
+    "big_label": "SUPPLY",
+    "big_value": "2 LEFT",
+    "rows": [
      {
-      "from": "me",
-      "text": "Wait, let me ask one question first."
+      "label": "Perceived",
+      "value": "High"
+     },
+     {
+      "label": "Actual Value",
+      "value": "Unchanged"
      }
     ],
-    "banner": "MIND CLEARING",
-    "banner_sub": "Stopping impulse buy"
+    "banner": "Mindtrap",
+    "banner_sub": "Scarcity creates false value"
    }
   },
   {
-   "say": "Would I buy this today if there were thousands available tomorrow?",
-   "emotion": "insight",
+   "say": "So Dan stops his fingers and asks himself one simple question.",
+   "emotion": "calm",
    "shot": {
     "type": "objeto",
     "object": "mug",
-    "title": "DECISION TIME",
-    "name": "Mark",
-    "display": "",
-    "fill": 0.9,
+    "title": "PAUSE",
+    "name": "Dan",
+    "display": "THINK",
+    "fill": 0.8,
     "callouts": [
      {
-      "label": "Question",
-      "sub": "If 1,000 in stock?"
+      "label": "STOP",
+      "sub": "Take a breath"
      },
      {
-      "label": "Result",
-      "sub": "No real need"
+      "label": "QUESTION",
+      "sub": "Break the spell"
      }
     ]
    }
   },
   {
-   "say": "Stripping away the timer revealed he did not need the purchase.",
-   "emotion": "relief",
-   "shot": {
-    "type": "phone",
-    "title": "CART CLEARED",
-    "header": "License Store",
-    "big_label": "Saved Amount",
-    "big_value": "$299",
-    "rows": [
-     {
-      "label": "Status",
-      "value": "Cancelled"
-     },
-     {
-      "label": "Cart Total",
-      "value": "$0"
-     }
-    ],
-    "banner": "ORDER CANCELLED",
-    "banner_sub": "Funds kept in account"
-   }
-  },
-  {
-   "say": "True value never depends on how fast a timer counts down.",
-   "emotion": "empowerment",
+   "say": "Would I buy this right now if it were always available at $200?",
+   "emotion": "empowered",
    "shot": {
     "type": "quote",
     "lines": [
-     "TRUE VALUE",
-     "NEVER EXPIRES"
+     "WOULD I BUY",
+     "WITHOUT THE",
+     "COUNTDOWN?"
     ],
-    "highlight": "VALUE"
+    "highlight": "COUNTDOWN"
+   }
+  },
+  {
+   "say": "By breaking the false rush, Dan saved $200 and calmly walked away.",
+   "emotion": "relieved",
+   "shot": {
+    "type": "line",
+    "title": "SAVINGS",
+    "subtitle": "Dan's money kept in bank",
+    "fmt": "${:,}",
+    "points": [
+     0.0,
+     50.0,
+     100.0,
+     150.0,
+     200.0
+    ],
+    "x_labels": [
+     "Start",
+     "Saved"
+    ]
+   }
+  },
+  {
+   "say": "Urgency sells the fear of missing out, never the value of the product.",
+   "emotion": "wise",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "DONT BUY THE",
+     "URGENCY"
+    ],
+    "highlight": "URGENCY"
    }
   }
  ],
- "words": 155,
+ "words": 162,
  "angulo": "a sale or countdown that pushes the character to buy now (scarcity, anchoring), and the question that breaks the spell"
 }

@@ -2,166 +2,175 @@
  "day": "2026-12-09",
  "slot": 1,
  "fps": 24,
- "total": 62.896,
+ "total": 63.92,
  "shots": [
   {
    "i": 0,
    "start": 0.0,
-   "end": 3.25,
+   "end": 3.559,
    "spec": {
-    "type": "objeto",
-    "object": "alarm_clock",
-    "title": "FLASH SALE",
-    "name": "Mark",
-    "display": "04:59",
-    "fill": 0.2,
-    "callouts": [
+    "type": "phone",
+    "title": "DEAL ENDS SOON",
+    "header": "Course Store",
+    "big_label": "PRICE",
+    "big_value": "$200",
+    "rows": [
      {
-      "label": "Countdown",
-      "sub": "5 minutes left"
+      "label": "Time Left",
+      "value": "3 mins"
      },
      {
-      "label": "Software",
-      "sub": "Pro License"
+      "label": "Price",
+      "value": "$200"
      }
     ],
-    "frames": 78,
+    "banner": "Flash Sale",
+    "banner_sub": "Ends in 3 minutes",
+    "frames": 85,
     "seed": 0
    }
   },
   {
    "i": 1,
-   "start": 3.25,
-   "end": 7.771,
+   "start": 3.559,
+   "end": 7.511,
    "spec": {
-    "type": "phone",
-    "title": "CHECKOUT",
-    "header": "License Store",
-    "big_label": "Remaining",
-    "big_value": "2 Left",
-    "rows": [
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "COUNTDOWN",
+    "name": "Dan",
+    "display": "0:03",
+    "fill": 0.2,
+    "callouts": [
      {
-      "label": "Regular Price",
-      "value": "$700"
+      "label": "FLASH SALE",
+      "sub": "Ends in 3 minutes"
      },
      {
-      "label": "Discount Price",
-      "value": "$299"
+      "label": "COUNTDOWN",
+      "sub": "Time running out"
      }
     ],
-    "banner": "LOW STOCK ALERT",
-    "banner_sub": "Only 2 items remaining",
-    "frames": 109,
-    "seed": 0
+    "frames": 95,
+    "seed": 1
    }
   },
   {
    "i": 2,
-   "start": 7.771,
-   "end": 11.208,
+   "start": 7.511,
+   "end": 11.549,
    "spec": {
     "type": "chat",
-    "title": "WORK CHAT",
-    "header": "Mark",
+    "title": "SAVINGS ALERT",
+    "header": "Course Store",
     "messages": [
      {
       "from": "them",
-      "text": "Did you grab the sale before timer ends?"
+      "text": "Sale ends in 3 minutes at $200!"
      },
      {
       "from": "me",
-      "text": "About to pay right now!"
+      "text": "Wait, should I buy now?"
      }
     ],
-    "banner": "REMINDER",
-    "banner_sub": "Cart expires in 3 mins",
-    "frames": 82,
+    "banner": "Cart Pending",
+    "banner_sub": "Reserved for 3 minutes",
+    "frames": 97,
     "seed": 0
    }
   },
   {
    "i": 3,
-   "start": 11.208,
-   "end": 14.909,
+   "start": 11.549,
+   "end": 15.284,
    "spec": {
-    "type": "objeto",
-    "object": "price_tag",
-    "title": "CHECKOUT ITEM",
-    "name": "Mark",
-    "display": "$299",
-    "fill": 0.5,
-    "callouts": [
-     {
-      "label": "Item",
-      "sub": "Video Suite"
-     },
-     {
-      "label": "Status",
-      "sub": "Unneeded Tool"
-     }
-    ],
-    "frames": 89,
-    "seed": 3
+    "type": "news",
+    "paper": {
+     "headline": [
+      "LIMITED STOCK",
+      "DEAL EXPIRES",
+      "ACT TODAY"
+     ],
+     "circle": "LIMITED",
+     "sub": "Urgent countdown timers trigger immediate buying decisions."
+    },
+    "frames": 90,
+    "seed": 0
    }
   },
   {
    "i": 4,
-   "start": 14.909,
-   "end": 19.159,
+   "start": 15.284,
+   "end": 19.149,
    "spec": {
     "type": "quote",
     "lines": [
-     "TICKING CLOCK",
-     "FEELS URGENT"
+     "THE SCARCITY",
+     "EFFECT"
     ],
-    "highlight": "URGENT",
-    "frames": 102,
+    "highlight": "SCARCITY",
+    "frames": 93,
     "seed": 0
    }
   },
   {
    "i": 5,
-   "start": 19.159,
-   "end": 23.293,
+   "start": 19.149,
+   "end": 24.918,
    "spec": {
-    "type": "news",
-    "paper": {
-     "headline": [
-      "SCARCITY",
-      "SUDDEN VALUE",
-      "IN BUYER MIND"
-     ],
-     "circle": "SUDDEN VALUE",
-     "sub": "1970s Social Psychology Findings"
-    },
-    "frames": 99,
-    "seed": 0
+    "type": "objeto",
+    "object": "notebook",
+    "title": "RESEARCH",
+    "name": "1975 Study",
+    "display": "Stephen Worchel",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "YEAR",
+      "sub": "1975"
+     },
+     {
+      "label": "LEAD AUTHOR",
+      "sub": "Stephen Worchel"
+     }
+    ],
+    "frames": 138,
+    "seed": 5
    }
   },
   {
    "i": 6,
-   "start": 23.293,
-   "end": 29.034,
+   "start": 24.918,
+   "end": 30.643,
    "spec": {
-    "type": "quote",
-    "lines": [
-     "STEPHEN WORCHEL",
-     "1975 STUDY"
+    "type": "chat",
+    "title": "1975 STUDY",
+    "header": "Researchers",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Here are two identical jars of cookies."
+     },
+     {
+      "from": "me",
+      "text": "What is inside them?"
+     }
     ],
-    "highlight": "1975",
-    "frames": 138,
+    "banner": "Experiment",
+    "banner_sub": "Testing perceived value",
+    "frames": 137,
     "seed": 0
    }
   },
   {
    "i": 7,
-   "start": 29.034,
-   "end": 32.914,
+   "start": 30.643,
+   "end": 34.866,
    "spec": {
     "type": "bars",
-    "title": "COOKIE JAR\nQTY",
-    "subtitle": "Items available in experiment",
-    "fmt": "{:,}",
+    "title": "COOKIES IN JAR\nSTUDY",
+    "subtitle": "Number of cookies per jar",
+    "fmt": "${:,}",
     "items": [
      {
       "label": "Jar A",
@@ -173,160 +182,138 @@
      }
     ],
     "hero": 1,
-    "frames": 93,
+    "frames": 101,
     "seed": 0
    }
   },
   {
    "i": 8,
-   "start": 32.914,
-   "end": 37.268,
+   "start": 34.866,
+   "end": 39.42,
    "spec": {
-    "type": "line",
-    "title": "COOKIE RATING",
-    "subtitle": "Perceived quality score out of",
-    "fmt": "{:,}",
-    "points": [
-     5.0,
-     6.0,
-     7.0,
-     8.0
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "DESIRABILITY",
+    "name": "Scarcity",
+    "display": "2 vs 10",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "JAR OF 2",
+      "sub": "Rated more desirable"
+     },
+     {
+      "label": "JAR OF 10",
+      "sub": "Rated less desirable"
+     }
     ],
-    "x_labels": [
-     "10 Jar",
-     "2 Jar"
-    ],
-    "frames": 104,
-    "seed": 0
+    "frames": 109,
+    "seed": 8
    }
   },
   {
    "i": 9,
-   "start": 37.268,
-   "end": 41.14,
+   "start": 39.42,
+   "end": 44.674,
    "spec": {
-    "type": "news",
-    "paper": {
-     "headline": [
-      "EXACT SAME",
-      "COOKIES IN",
-      "BOTH JARS"
-     ],
-     "circle": "EXACT SAME",
-     "sub": "Only perceived availability changed rating"
-    },
-    "frames": 93,
+    "type": "phone",
+    "title": "BRAIN TRAP",
+    "header": "Perception",
+    "big_label": "SUPPLY",
+    "big_value": "2 LEFT",
+    "rows": [
+     {
+      "label": "Perceived",
+      "value": "High"
+     },
+     {
+      "label": "Actual Value",
+      "value": "Unchanged"
+     }
+    ],
+    "banner": "Mindtrap",
+    "banner_sub": "Scarcity creates false value",
+    "frames": 126,
     "seed": 0
    }
   },
   {
    "i": 10,
-   "start": 41.14,
-   "end": 46.0,
+   "start": 44.674,
+   "end": 48.871,
    "spec": {
     "type": "objeto",
-    "object": "notebook",
-    "title": "BRAIN TRAP",
-    "name": "Mark",
-    "display": "Urgency = Worth?",
-    "fill": 0.5,
+    "object": "mug",
+    "title": "PAUSE",
+    "name": "Dan",
+    "display": "THINK",
+    "fill": 0.8,
     "callouts": [
      {
-      "label": "Trigger",
-      "sub": "Countdown Timer"
+      "label": "STOP",
+      "sub": "Take a breath"
      },
      {
-      "label": "Illusion",
-      "sub": "High Value"
+      "label": "QUESTION",
+      "sub": "Break the spell"
      }
     ],
-    "frames": 117,
+    "frames": 101,
     "seed": 10
    }
   },
   {
    "i": 11,
-   "start": 46.0,
-   "end": 50.072,
+   "start": 48.871,
+   "end": 53.355,
    "spec": {
-    "type": "chat",
-    "title": "PAUSE & THINK",
-    "header": "Mark",
-    "messages": [
-     {
-      "from": "me",
-      "text": "Wait, let me ask one question first."
-     }
+    "type": "quote",
+    "lines": [
+     "WOULD I BUY",
+     "WITHOUT THE",
+     "COUNTDOWN?"
     ],
-    "banner": "MIND CLEARING",
-    "banner_sub": "Stopping impulse buy",
-    "frames": 98,
+    "highlight": "COUNTDOWN",
+    "frames": 108,
     "seed": 0
    }
   },
   {
    "i": 12,
-   "start": 50.072,
-   "end": 54.079,
+   "start": 53.355,
+   "end": 58.401,
    "spec": {
-    "type": "objeto",
-    "object": "mug",
-    "title": "DECISION TIME",
-    "name": "Mark",
-    "display": "",
-    "fill": 0.9,
-    "callouts": [
-     {
-      "label": "Question",
-      "sub": "If 1,000 in stock?"
-     },
-     {
-      "label": "Result",
-      "sub": "No real need"
-     }
+    "type": "line",
+    "title": "SAVINGS",
+    "subtitle": "Dan's money kept in bank",
+    "fmt": "${:,}",
+    "points": [
+     0.0,
+     50.0,
+     100.0,
+     150.0,
+     200.0
     ],
-    "frames": 96,
-    "seed": 12
-   }
-  },
-  {
-   "i": 13,
-   "start": 54.079,
-   "end": 58.036,
-   "spec": {
-    "type": "phone",
-    "title": "CART CLEARED",
-    "header": "License Store",
-    "big_label": "Saved Amount",
-    "big_value": "$299",
-    "rows": [
-     {
-      "label": "Status",
-      "value": "Cancelled"
-     },
-     {
-      "label": "Cart Total",
-      "value": "$0"
-     }
+    "x_labels": [
+     "Start",
+     "Saved"
     ],
-    "banner": "ORDER CANCELLED",
-    "banner_sub": "Funds kept in account",
-    "frames": 95,
+    "frames": 121,
     "seed": 0
    }
   },
   {
-   "i": 14,
-   "start": 58.036,
-   "end": 62.896,
+   "i": 13,
+   "start": 58.401,
+   "end": 63.92,
    "spec": {
     "type": "quote",
     "lines": [
-     "TRUE VALUE",
-     "NEVER EXPIRES"
+     "DONT BUY THE",
+     "URGENCY"
     ],
-    "highlight": "VALUE",
-    "frames": 117,
+    "highlight": "URGENCY",
+    "frames": 132,
     "seed": 0
    }
   }

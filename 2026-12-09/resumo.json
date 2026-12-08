@@ -1,9 +1,23 @@
 [
  {
   "slot": 1,
-  "ok": false,
-  "problemas": [
-   "faltam clipes ['14.mp4']"
-  ]
+  "ok": true,
+  "duracao": 63.92,
+  "problemas": [],
+  "avisos": []
+ },
+ {
+  "slot": 2,
+  "ok": true,
+  "duracao": 64.04,
+  "problemas": [],
+  "avisos": []
+ },
+ {
+  "slot": 3,
+  "ok": true,
+  "duracao": 63.29,
+  "problemas": [],
+  "avisos": []
  }
 ]
