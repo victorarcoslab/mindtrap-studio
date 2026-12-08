@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-09",
+ "videos": [
+  {
+   "slot": 1,
+   "id": "kRm6UyOAAOk",
+   "title": "Why a 3-Minute Timer Almost Made Him Waste $200",
+   "topic": "Scarcity Effect and Countdown Timers",
+   "publish_at": "2026-12-09T15:20:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 2,
+   "id": "wBUDUmxIvaU",
+   "title": "Why Maya Stayed Silent When the Whole Room Agreed",
+   "topic": "The Asch Conformity Effect and the power of one dissenting voice in groups",
+   "publish_at": "2026-12-09T19:20:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 3,
+   "id": "e_GVidzmt_A",
+   "title": "Why It's So Hard to Cancel That Unused Subscription",
+   "topic": "The Sunk Cost Fallacy and subscriptions",
+   "publish_at": "2026-12-09T23:20:00+00:00",
+   "estilo": "cena3d"
+  }
+ ]
+}
