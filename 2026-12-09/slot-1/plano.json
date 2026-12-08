@@ -1,0 +1,334 @@
+{
+ "day": "2026-12-09",
+ "slot": 1,
+ "fps": 24,
+ "total": 62.896,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.25,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "FLASH SALE",
+    "name": "Mark",
+    "display": "04:59",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Countdown",
+      "sub": "5 minutes left"
+     },
+     {
+      "label": "Software",
+      "sub": "Pro License"
+     }
+    ],
+    "frames": 78,
+    "seed": 0
+   }
+  },
+  {
+   "i": 1,
+   "start": 3.25,
+   "end": 7.771,
+   "spec": {
+    "type": "phone",
+    "title": "CHECKOUT",
+    "header": "License Store",
+    "big_label": "Remaining",
+    "big_value": "2 Left",
+    "rows": [
+     {
+      "label": "Regular Price",
+      "value": "$700"
+     },
+     {
+      "label": "Discount Price",
+      "value": "$299"
+     }
+    ],
+    "banner": "LOW STOCK ALERT",
+    "banner_sub": "Only 2 items remaining",
+    "frames": 109,
+    "seed": 0
+   }
+  },
+  {
+   "i": 2,
+   "start": 7.771,
+   "end": 11.208,
+   "spec": {
+    "type": "chat",
+    "title": "WORK CHAT",
+    "header": "Mark",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Did you grab the sale before timer ends?"
+     },
+     {
+      "from": "me",
+      "text": "About to pay right now!"
+     }
+    ],
+    "banner": "REMINDER",
+    "banner_sub": "Cart expires in 3 mins",
+    "frames": 82,
+    "seed": 0
+   }
+  },
+  {
+   "i": 3,
+   "start": 11.208,
+   "end": 14.909,
+   "spec": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "CHECKOUT ITEM",
+    "name": "Mark",
+    "display": "$299",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Item",
+      "sub": "Video Suite"
+     },
+     {
+      "label": "Status",
+      "sub": "Unneeded Tool"
+     }
+    ],
+    "frames": 89,
+    "seed": 3
+   }
+  },
+  {
+   "i": 4,
+   "start": 14.909,
+   "end": 19.159,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "TICKING CLOCK",
+     "FEELS URGENT"
+    ],
+    "highlight": "URGENT",
+    "frames": 102,
+    "seed": 0
+   }
+  },
+  {
+   "i": 5,
+   "start": 19.159,
+   "end": 23.293,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "SCARCITY",
+      "SUDDEN VALUE",
+      "IN BUYER MIND"
+     ],
+     "circle": "SUDDEN VALUE",
+     "sub": "1970s Social Psychology Findings"
+    },
+    "frames": 99,
+    "seed": 0
+   }
+  },
+  {
+   "i": 6,
+   "start": 23.293,
+   "end": 29.034,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "STEPHEN WORCHEL",
+     "1975 STUDY"
+    ],
+    "highlight": "1975",
+    "frames": 138,
+    "seed": 0
+   }
+  },
+  {
+   "i": 7,
+   "start": 29.034,
+   "end": 32.914,
+   "spec": {
+    "type": "bars",
+    "title": "COOKIE JAR\nQTY",
+    "subtitle": "Items available in experiment",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Jar A",
+      "value": 10.0
+     },
+     {
+      "label": "Jar B",
+      "value": 2.0
+     }
+    ],
+    "hero": 1,
+    "frames": 93,
+    "seed": 0
+   }
+  },
+  {
+   "i": 8,
+   "start": 32.914,
+   "end": 37.268,
+   "spec": {
+    "type": "line",
+    "title": "COOKIE RATING",
+    "subtitle": "Perceived quality score out of",
+    "fmt": "{:,}",
+    "points": [
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "x_labels": [
+     "10 Jar",
+     "2 Jar"
+    ],
+    "frames": 104,
+    "seed": 0
+   }
+  },
+  {
+   "i": 9,
+   "start": 37.268,
+   "end": 41.14,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "EXACT SAME",
+      "COOKIES IN",
+      "BOTH JARS"
+     ],
+     "circle": "EXACT SAME",
+     "sub": "Only perceived availability changed rating"
+    },
+    "frames": 93,
+    "seed": 0
+   }
+  },
+  {
+   "i": 10,
+   "start": 41.14,
+   "end": 46.0,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "BRAIN TRAP",
+    "name": "Mark",
+    "display": "Urgency = Worth?",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Trigger",
+      "sub": "Countdown Timer"
+     },
+     {
+      "label": "Illusion",
+      "sub": "High Value"
+     }
+    ],
+    "frames": 117,
+    "seed": 10
+   }
+  },
+  {
+   "i": 11,
+   "start": 46.0,
+   "end": 50.072,
+   "spec": {
+    "type": "chat",
+    "title": "PAUSE & THINK",
+    "header": "Mark",
+    "messages": [
+     {
+      "from": "me",
+      "text": "Wait, let me ask one question first."
+     }
+    ],
+    "banner": "MIND CLEARING",
+    "banner_sub": "Stopping impulse buy",
+    "frames": 98,
+    "seed": 0
+   }
+  },
+  {
+   "i": 12,
+   "start": 50.072,
+   "end": 54.079,
+   "spec": {
+    "type": "objeto",
+    "object": "mug",
+    "title": "DECISION TIME",
+    "name": "Mark",
+    "display": "",
+    "fill": 0.9,
+    "callouts": [
+     {
+      "label": "Question",
+      "sub": "If 1,000 in stock?"
+     },
+     {
+      "label": "Result",
+      "sub": "No real need"
+     }
+    ],
+    "frames": 96,
+    "seed": 12
+   }
+  },
+  {
+   "i": 13,
+   "start": 54.079,
+   "end": 58.036,
+   "spec": {
+    "type": "phone",
+    "title": "CART CLEARED",
+    "header": "License Store",
+    "big_label": "Saved Amount",
+    "big_value": "$299",
+    "rows": [
+     {
+      "label": "Status",
+      "value": "Cancelled"
+     },
+     {
+      "label": "Cart Total",
+      "value": "$0"
+     }
+    ],
+    "banner": "ORDER CANCELLED",
+    "banner_sub": "Funds kept in account",
+    "frames": 95,
+    "seed": 0
+   }
+  },
+  {
+   "i": 14,
+   "start": 58.036,
+   "end": 62.896,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "TRUE VALUE",
+     "NEVER EXPIRES"
+    ],
+    "highlight": "VALUE",
+    "frames": 117,
+    "seed": 0
+   }
+  }
+ ]
+}
