@@ -1,0 +1,37 @@
+{
+ "nome": "Mindtrap Tales",
+ "nicho": "the psychology behind everyday decisions",
+ "formato": "one named, well-established psychology effect or bias (anchoring, sunk cost, decoy effect, Zeigarnik...) shown through an everyday situation, with the real study behind it.",
+ "cenas": [
+  "think",
+  "versus",
+  "chart",
+  "number",
+  "react",
+  "phone",
+  "stack",
+  "timer",
+  "clue"
+ ],
+ "props": [
+  "brain",
+  "coin",
+  "card",
+  "phone",
+  "clock",
+  "question",
+  "bulb",
+  "coffee",
+  "trophy",
+  "key"
+ ],
+ "categoria": 27,
+ "hashtags": [
+  "#psychology",
+  "#mindtricks",
+  "#mindtraptales"
+ ],
+ "ideias": "Examples of the kind: why 9.99 feels cheaper, why you finish a bad movie.",
+ "voz": "am_michael",
+ "evitar": []
+}
