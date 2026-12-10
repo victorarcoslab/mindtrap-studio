@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-10",
+ "canal": "Mindtrap Tales",
+ "status": "publicado",
+ "at": "2026-12-10T00:20:23+00:00",
+ "title": "What 30 Days Without Morning Phone Scrolling Does",
+ "topic": "How morning phone scrolling causes persistent attention residue",
+ "duration": 713.2,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "685.30: On-screen card displays broken placeholder text '[OBJECT OBJECT]'"
+  ]
+ },
+ "words": 1749,
+ "minutos_de_maquina": 26.4,
+ "video_id": "jop5uiXlHkQ",
+ "url": "https://youtu.be/jop5uiXlHkQ",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
