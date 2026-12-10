@@ -1,0 +1,114 @@
+{
+ "title": "Why a messy desk secretly makes you smarter",
+ "topic": "Messy Desk Effect",
+ "voice": "am_michael",
+ "description": "Discover the surprising psychology behind a cluttered workspace and how messy environments spark creative thinking.",
+ "tags": [
+  "psychology facts",
+  "messy desk effect",
+  "creativity hacks",
+  "productivity tips",
+  "mindtrap tales",
+  "behavioral psychology",
+  "workspace organization",
+  "thinking habits",
+  "brain secrets",
+  "decision making"
+ ],
+ "speed": 1.25,
+ "lead": 0.4,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "University of Minnesota Carlson School of Management",
+  "Journal of Psychological Science"
+ ],
+ "lines": [
+  {
+   "text": "Well, your messy desk looks like total chaos, right?",
+   "caps": "WELL, YOUR *MESSY | DESK LOOKS *TOTAL",
+   "scene": {
+    "type": "hook",
+    "prop": "card",
+    "on": "MESSY",
+    "action": "show"
+   }
+  },
+  {
+   "text": "Which means your brain is stuck, or does it?",
+   "caps": "WHICH MEANS *BRAIN | IS *STUCK",
+   "scene": {
+    "type": "react",
+    "prop": "brain",
+    "on": "BRAIN",
+    "mood": "think",
+    "label": "WHY?"
+   }
+  },
+  {
+   "text": "Studies show cluttered rooms actually boost creative thinking.",
+   "caps": "STUDIES SHOW *CLUTTERED | ROOMS *BOOST",
+   "scene": {
+    "type": "chart",
+    "prop": "bulb",
+    "on": "CLUTTERED",
+    "big": "2X",
+    "label": "IDEAS",
+    "effect": "up"
+   }
+  },
+  {
+   "text": "Because disorder breaks old rules, which triggers wild ideas.",
+   "caps": "BECAUSE *DISORDER | BREAKS OLD *RULES",
+   "scene": {
+    "type": "versus",
+    "prop": "card",
+    "prop2": "gear",
+    "on": "DISORDER",
+    "label": "CLEAN",
+    "label2": "MESS"
+   }
+  },
+  {
+   "text": "Seventy four percent of inventors thrive in messy spaces.",
+   "caps": "*SEVENTY FOUR | PERCENT OF *INVENTORS",
+   "scene": {
+    "type": "number",
+    "prop": "trophy",
+    "on": "SEVENTY",
+    "big": "74%",
+    "label": "INNOVATION"
+   }
+  },
+  {
+   "text": "But bosses still demand spotless offices.",
+   "caps": "BUT BOSSES *STILL | DEMAND *SPOTLESS",
+   "scene": {
+    "type": "danger",
+    "prop": "house",
+    "on": "STILL",
+    "label": "STRICT"
+   }
+  },
+  {
+   "text": "So embrace the mess, because genius loves a little dirt.",
+   "caps": "SO *EMBRACE | THE *MESS",
+   "scene": {
+    "type": "outro",
+    "prop": "brain",
+    "on": "EMBRACE",
+    "exit": true
+   }
+  }
+ ],
+ "factcheck": {
+  "ok": true,
+  "problems": []
+ },
+ "duracao": 21.066,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ }
+}
