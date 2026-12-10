@@ -32,6 +32,52 @@
   "#mindtraptales"
  ],
  "ideias": "Examples of the kind: why 9.99 feels cheaper, why you finish a bad movie.",
- "voz": "am_michael",
- "evitar": []
+ "voz": "af_heart",
+ "evitar": [],
+ "visual": {
+  "palette": {
+   "bg": "#EFE8F7",
+   "wall": "#E7DDF5",
+   "floor": "#CFC0E6",
+   "capHi": "#FF7AD9",
+   "hair": "#2A1A12",
+   "hairHi": "#4A3022",
+   "skin": "#F0C2A2",
+   "cyan": "#B48CFF"
+  },
+  "host": {
+   "hair": "long"
+  },
+  "salas": [
+   "board",
+   "window"
+  ],
+  "capY": 1400,
+  "acentos": [
+   {
+    "shirt": "#7A4FD1",
+    "shirtShade": "#6440B3"
+   },
+   {
+    "shirt": "#D14F8C",
+    "shirtShade": "#B34078"
+   },
+   {
+    "shirt": "#3E8FD1",
+    "shirtShade": "#3277B0"
+   }
+  ],
+  "musica": {
+   "tipo": "bed",
+   "bpm": [
+    88,
+    96
+   ],
+   "tons": [
+    1,
+    3,
+    5
+   ]
+  }
+ }
 }
