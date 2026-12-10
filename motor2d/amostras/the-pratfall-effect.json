@@ -1,0 +1,329 @@
+{
+ "visual": {
+  "palette": {
+   "bg": "#EFE8F7",
+   "wall": "#E7DDF5",
+   "floor": "#CFC0E6",
+   "capHi": "#FF7AD9",
+   "hair": "#2A1A12",
+   "hairHi": "#4A3022",
+   "skin": "#F0C2A2",
+   "cyan": "#B48CFF",
+   "shirt": "#D14F8C",
+   "shirtShade": "#B34078"
+  },
+  "host": {
+   "hair": "long",
+   "room": "window"
+  },
+  "capY": 1400
+ },
+ "music": "bed",
+ "tom": 5,
+ "bpm": 88,
+ "title": "Why Clumsy People Are More Likable (The Pratfall Effect)",
+ "topic": "The Pratfall Effect",
+ "voice": "af_heart",
+ "description": "Discover why making an embarrassing blunder can actually boost your charisma, according to a classic 1966 psychology experiment. But be careful: the Pratfall Effect has a brutal catch you need to know.",
+ "tags": [
+  "pratfall effect",
+  "psychology facts",
+  "social psychology",
+  "elliot aronson",
+  "charisma hacks",
+  "likability bias",
+  "interview psychology",
+  "mindtrap tales"
+ ],
+ "speed": 1.05,
+ "lead": 0.4,
+ "outro": 0.8,
+ "gap": 0.22,
+ "sources": [
+  "Aronson, E., Willerman, B., & Floyd, J. (1966). The effect of a pratfall on increasing interpersonal attractiveness. Psychonomic Science.",
+  "American Psychological Association (APA Dictionary of Psychology: Pratfall Effect)"
+ ],
+ "lines": [
+  {
+   "text": "Ever spill coffee during a job interview?",
+   "caps": "EVER *SPILL | COFFEE *DURING | A JOB *INTERVIEW?",
+   "scene": {
+    "type": "hook",
+    "prop": "coffee",
+    "action": "show",
+    "on": "interview"
+   }
+  },
+  {
+   "text": "Well, that clumsy mistake might get you hired.",
+   "caps": "WELL, *THAT | CLUMSY *MISTAKE | MIGHT *GET | YOU *HIRED.",
+   "scene": {
+    "type": "react",
+    "mood": "smirk",
+    "prop": "card",
+    "label": "HIRED!",
+    "on": "hired"
+   }
+  },
+  {
+   "text": "Psychologists call this quirk the Pratfall Effect.",
+   "caps": "PSYCHOLOGISTS *CALL | THIS *QUIRK | THE PRATFALL *EFFECT.",
+   "scene": {
+    "type": "clue",
+    "prop": "brain",
+    "label": "PRATFALL",
+    "on": "Pratfall"
+   }
+  },
+  {
+   "text": "Back in nineteen sixty-six, Elliot Aronson tested it.",
+   "caps": "BACK IN *NINETEEN | SIXTY-SIX, *ELLIOT | ARONSON *TESTED IT.",
+   "scene": {
+    "type": "map",
+    "where": "center",
+    "big": "1966",
+    "label": "MINNESOTA",
+    "prop": "clock",
+    "on": "nineteen"
+   }
+  },
+  {
+   "text": "Students listened to recordings of people answering questions.",
+   "caps": "STUDENTS *LISTENED | TO *RECORDINGS | OF *PEOPLE | ANSWERING *QUESTIONS.",
+   "scene": {
+    "type": "phone",
+    "labels": [
+     "QUIZ RECORDING",
+     "STUDENT EVAL"
+    ],
+    "label": "EXPERIMENT",
+    "on": "recordings"
+   }
+  },
+  {
+   "text": "One candidate was brilliant, scoring ninety-two percent.",
+   "caps": "ONE CANDIDATE *WAS | BRILLIANT, *SCORING | NINETY-TWO *PERCENT.",
+   "scene": {
+    "type": "number",
+    "big": "92%",
+    "label": "QUIZ SCORE",
+    "prop": "trophy",
+    "on": "ninety-two"
+   }
+  },
+  {
+   "text": "He answered every tough question with effortless ease.",
+   "caps": "HE *ANSWERED | EVERY TOUGH *QUESTION | WITH EFFORTLESS *EASE.",
+   "scene": {
+    "type": "think",
+    "mood": "smirk",
+    "prop": "bulb",
+    "label": "GENIUS",
+    "on": "effortless"
+   }
+  },
+  {
+   "text": "But near the end, an accident happened.",
+   "caps": "BUT *NEAR | THE *END, | AN ACCIDENT *HAPPENED.",
+   "scene": {
+    "type": "danger",
+    "prop": "coffee",
+    "label": "OOPS!",
+    "crack": false,
+    "on": "accident"
+   }
+  },
+  {
+   "text": "He knocked over a cup, spilling coffee everywhere.",
+   "caps": "HE KNOCKED *OVER | A *CUP, | SPILLING COFFEE *EVERYWHERE.",
+   "scene": {
+    "type": "react",
+    "mood": "shock",
+    "prop": "coffee",
+    "label": "SPILL!",
+    "on": "spilling"
+   }
+  },
+  {
+   "text": "You would expect people to judge him harshly.",
+   "caps": "YOU WOULD *EXPECT | PEOPLE TO *JUDGE | HIM *HARSHLY.",
+   "scene": {
+    "type": "think",
+    "prop": "question",
+    "label": "RUINED?",
+    "on": "harshly"
+   }
+  },
+  {
+   "text": "Yet the exact opposite happened on their scorecards.",
+   "caps": "YET THE *EXACT | OPPOSITE *HAPPENED | ON THEIR *SCORECARDS.",
+   "scene": {
+    "type": "chart",
+    "values": [
+     45,
+     70,
+     95
+    ],
+    "effect": "up",
+    "big": "RATED",
+    "label": "POPULARITY",
+    "on": "scorecards"
+   }
+  },
+  {
+   "text": "His likability shot up by twelve percent.",
+   "caps": "HIS *LIKABILITY | SHOT UP *BY | TWELVE *PERCENT.",
+   "scene": {
+    "type": "number",
+    "big": "+12%",
+    "label": "CHARM BOOST",
+    "prop": "heartprop",
+    "on": "twelve"
+   }
+  },
+  {
+   "text": "Why? Because sheer perfection makes people feel insecure.",
+   "caps": "WHY? *BECAUSE | SHEER *PERFECTION | MAKES *PEOPLE | FEEL *INSECURE.",
+   "scene": {
+    "type": "versus",
+    "prop": "crown",
+    "prop2": "coffee",
+    "label": "PERFECT",
+    "label2": "HUMAN",
+    "on": "insecure"
+   }
+  },
+  {
+   "text": "We secretly find flawless people cold and distant.",
+   "caps": "WE SECRETLY *FIND | FLAWLESS *PEOPLE | COLD AND *DISTANT.",
+   "scene": {
+    "type": "react",
+    "mood": "think",
+    "prop": "mask",
+    "label": "ROBOTIC",
+    "on": "cold"
+   }
+  },
+  {
+   "text": "That tiny slip-up made him relatable and human.",
+   "caps": "THAT TINY *SLIP-UP | MADE HIM *RELATABLE | AND *HUMAN.",
+   "scene": {
+    "type": "clue",
+    "prop": "coffee",
+    "label": "RELATABLE",
+    "on": "relatable"
+   }
+  },
+  {
+   "text": "Yet that was not the strangest part.",
+   "caps": "YET *THAT | WAS NOT *THE | STRANGEST *PART.",
+   "scene": {
+    "type": "react",
+    "mood": "shock",
+    "label": "WAIT!",
+    "on": "strangest"
+   }
+  },
+  {
+   "text": "Aronson also tested an average contestant answering poorly.",
+   "caps": "ARONSON ALSO *TESTED | AN AVERAGE *CONTESTANT | ANSWERING *POORLY.",
+   "scene": {
+    "type": "versus",
+    "prop": "card",
+    "prop2": "question",
+    "label": "MEDIOCRE",
+    "label2": "WRONG",
+    "on": "poorly"
+   }
+  },
+  {
+   "text": "When that struggling contestant spilled the same coffee?",
+   "caps": "WHEN THAT *STRUGGLING | CONTESTANT *SPILLED | THE SAME *COFFEE?",
+   "scene": {
+    "type": "danger",
+    "prop": "coffee",
+    "label": "SAME ERROR",
+    "crack": true,
+    "on": "coffee"
+   }
+  },
+  {
+   "text": "His likability plummeted straight off a cliff.",
+   "caps": "HIS *LIKABILITY | PLUMMETED *STRAIGHT | OFF A *CLIFF.",
+   "scene": {
+    "type": "chart",
+    "values": [
+     75,
+     45,
+     15
+    ],
+    "effect": "down",
+    "big": "-30%",
+    "label": "DISLIKED",
+    "on": "plummeted"
+   }
+  },
+  {
+   "text": "Clumsiness only charms others if you seem competent.",
+   "caps": "CLUMSINESS ONLY *CHARMS | OTHERS IF *YOU | SEEM *COMPETENT.",
+   "scene": {
+    "type": "think",
+    "mood": "smirk",
+    "prop": "trophy",
+    "label": "COMPETENCE",
+    "on": "competent"
+   }
+  },
+  {
+   "text": "Without real skill, mistakes just look careless.",
+   "caps": "WITHOUT REAL *SKILL, | MISTAKES *JUST | LOOK *CARELESS.",
+   "scene": {
+    "type": "react",
+    "mood": "think",
+    "prop": "question",
+    "label": "CARELESS",
+    "on": "careless"
+   }
+  },
+  {
+   "text": "Which means you must show talent first.",
+   "caps": "WHICH *MEANS | YOU MUST *SHOW | TALENT *FIRST.",
+   "scene": {
+    "type": "stack",
+    "prop": "trophy",
+    "big": "SKILL",
+    "label": "STEP ONE",
+    "on": "talent"
+   }
+  },
+  {
+   "text": "Master your craft before entering that room.",
+   "caps": "MASTER YOUR *CRAFT | BEFORE *ENTERING | THAT *ROOM.",
+   "scene": {
+    "type": "clue",
+    "prop": "key",
+    "label": "BE GREAT",
+    "on": "craft"
+   }
+  },
+  {
+   "text": "Then, go ahead and spill that coffee.",
+   "caps": "THEN, GO *AHEAD | AND *SPILL | THAT *COFFEE.",
+   "scene": {
+    "type": "outro",
+    "prop": "coffee",
+    "exit": true,
+    "on": "spill"
+   }
+  }
+ ],
+ "factcheck": {
+  "ok": true,
+  "problems": []
+ },
+ "duracao": 67.168,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ }
+}
