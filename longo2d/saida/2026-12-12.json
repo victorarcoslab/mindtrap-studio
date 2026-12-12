@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-12",
+ "canal": "Mindtrap Tales",
+ "status": "erro",
+ "at": "2026-12-12T06:34:26+00:00",
+ "etapa": "roteiro",
+ "erro": "RuntimeError: não saiu um tema novo em 3 tentativas: Your previous idea \"What Happens When You Stop Morning Phone Scrolling for 30 Days\" is too close to \"What Happens When You Stop Morning Phone Scrolling for 30 Days\". Pick a clearly different subject.",
+ "minutos_de_maquina": 1.0
+}
