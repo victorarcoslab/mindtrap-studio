@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-13",
+ "canal": "Mindtrap Tales",
+ "status": "publicado",
+ "at": "2026-12-13T05:14:15+00:00",
+ "title": "The Spotlight Effect: Why No One Noticed Your Mistake",
+ "topic": "The Spotlight Effect and overcoming social anxiety",
+ "duration": 694.6,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ },
+ "words": 1915,
+ "minutos_de_maquina": 39.0,
+ "video_id": "2xuExmHiWXw",
+ "url": "https://youtu.be/2xuExmHiWXw",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
