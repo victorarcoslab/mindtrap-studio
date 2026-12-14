@@ -1,8 +1,9 @@
 {
  "nome": "Mindtrap Tales",
  "nicho": "the psychology behind everyday decisions",
- "formato": "one named, well-established psychology effect or bias (anchoring, sunk cost, decoy effect, Zeigarnik...) shown through an everyday situation, with the real study behind it.",
+ "formato": "'Why you always...?' about ONE everyday thing the viewer does without noticing (picking the big popcorn, rereading a sent text, keeping a full closet): show the situation first, then what happens in their head step by step, and only near the end name the well-established effect and the real study behind it.",
  "cenas": [
+  "hook",
   "think",
   "versus",
   "chart",
@@ -79,5 +80,23 @@
     5
    ]
   }
+ },
+ "padrao": {
+  "medido_em": "2026-12-14",
+  "gancho": "Line 1 accuses the viewer of the everyday behavior ('You always pick the bigger popcorn.'); scene 1 shows the object of that behavior (hook with action 'show', or versus).",
+  "titulos": [
+   "Why You Always Buy the Biggest Popcorn",
+   "Why You Can't Stop Thinking About One Task",
+   "Why You Trust a Price That Ends in 99"
+  ],
+  "titulo_max": 48,
+  "titulo_proibido": [
+   "effect",
+   "fallacy",
+   "bias",
+   "rule",
+   "paradox"
+  ],
+  "fora": "money math and investing, scams, Stoic advice, the human body and food"
  }
 }
