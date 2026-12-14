@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-14",
+ "canal": "Mindtrap Tales",
+ "status": "publicado",
+ "at": "2026-12-14T04:24:47+00:00",
+ "title": "Why You Always Buy the Upgrade (And How to Stop)",
+ "topic": "How the decoy effect manipulates everyday consumer choices",
+ "duration": 755.6,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "463.05: on-screen text overlaps and covers each other",
+   "670.95: typo in graphic label ($1,10 instead of $1,100)"
+  ]
+ },
+ "words": 1876,
+ "minutos_de_maquina": 39.3,
+ "video_id": "_B9VH-euT80",
+ "url": "https://youtu.be/_B9VH-euT80",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
