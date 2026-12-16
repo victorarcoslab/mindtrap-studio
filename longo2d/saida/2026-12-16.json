@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-16",
+ "canal": "Mindtrap Tales",
+ "status": "publicado",
+ "at": "2026-12-16T06:34:07+00:00",
+ "title": "Why You Rebel Against Good Advice (And Sabotage Yourself)",
+ "topic": "Why we resist good advice and sabotage our own choices",
+ "duration": 683.8,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "350.55: text says $4,850 but narration states $2,350 operating expenses"
+  ]
+ },
+ "words": 1676,
+ "minutos_de_maquina": 30.5,
+ "video_id": "cdr8bu9p1sg",
+ "url": "https://youtu.be/cdr8bu9p1sg",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
