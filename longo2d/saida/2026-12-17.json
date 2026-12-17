@@ -2,23 +2,16 @@
  "date": "2026-12-17",
  "canal": "Mindtrap Tales",
  "status": "erro",
- "at": "2026-12-17T01:20:38+00:00",
- "title": "Why You Think Everyone Can Notice Your Nervousness",
- "topic": "how the illusion of transparency causes unnecessary panic and overexplaining",
- "duration": 580.1,
+ "at": "2026-12-17T01:42:09+00:00",
+ "title": "Why You Regret Good Decisions (And How to Stop)",
+ "topic": "Judging decisions by their outcomes rather than their logic",
+ "duration": 628.6,
  "qa_visual": {
-  "ok": false,
-  "problems": [
-   "253.75: The calendar displays '1998' which is irrelevant to the narrative about Julian's presentation.",
-   "326.25: The calendar displays '1998' and the text 'EVERYDAY COLLEGE STUDENTS' which contradicts the narrative about Julian's professional boardroom presentation.",
-   "398.75: The text 'THE SAVITSKY REVERSAL' and 'PART 6' are not mentioned in the provided narration.",
-   "413.75: The text 'NINETY-SECOND EXPLANATION ABOUT' is not mentioned in the provided narration.",
-   "427.75: The text '6.4 SPEECH QUALITY OF KNOWLEDGE WORKED' is not mentioned in the provided narration.",
-   "485.75: The text 'ENGINEERING DATA' is not mentioned in the provided narration."
-  ]
+  "ok": true,
+  "problems": []
  },
- "words": 1464,
- "minutos_de_maquina": 20.5,
+ "words": 1725,
+ "minutos_de_maquina": 26.0,
  "etapa": "publicar",
  "erro": "RuntimeError: início do upload: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:490055838391'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Video Uploa"
 }
