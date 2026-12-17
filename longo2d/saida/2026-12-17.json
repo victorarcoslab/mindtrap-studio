@@ -1,17 +1,21 @@
 {
  "date": "2026-12-17",
  "canal": "Mindtrap Tales",
- "status": "erro",
- "at": "2026-12-17T01:42:09+00:00",
- "title": "Why You Regret Good Decisions (And How to Stop)",
- "topic": "Judging decisions by their outcomes rather than their logic",
- "duration": 628.6,
+ "status": "publicado",
+ "at": "2026-12-17T02:09:03+00:00",
+ "title": "Why people completely miss your clear instructions",
+ "topic": "Why clear instructions fail and how to fix them",
+ "duration": 692.6,
  "qa_visual": {
-  "ok": true,
-  "problems": []
+  "ok": false,
+  "problems": [
+   "337.35: empty frame with no illustration or visual content"
+  ]
  },
- "words": 1725,
- "minutos_de_maquina": 26.0,
- "etapa": "publicar",
- "erro": "RuntimeError: início do upload: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:490055838391'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Video Uploa"
+ "words": 1812,
+ "minutos_de_maquina": 23.6,
+ "video_id": "yzfe4NN3H4c",
+ "url": "https://youtu.be/yzfe4NN3H4c",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
 }
