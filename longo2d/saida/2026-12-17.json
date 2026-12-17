@@ -2,24 +2,23 @@
  "date": "2026-12-17",
  "canal": "Mindtrap Tales",
  "status": "erro",
- "at": "2026-12-17T00:55:05+00:00",
- "title": "Why Being Good All Week Makes You Spend More",
- "topic": "How self-licensing turns small good choices into costly bad decisions",
- "duration": 692.0,
+ "at": "2026-12-17T01:20:38+00:00",
+ "title": "Why You Think Everyone Can Notice Your Nervousness",
+ "topic": "how the illusion of transparency causes unnecessary panic and overexplaining",
+ "duration": 580.1,
  "qa_visual": {
   "ok": false,
   "problems": [
-   "43.25: Text 'SMELL OF BUTTERY' is incomplete/cut off.",
-   "181.65: Text 'RED THAN BEFORE' is grammatically incorrect in context.",
-   "216.25: Text 'HE BROWSES NOISE-CANCELING' contradicts the narration about a smartwatch.",
-   "406.55: Text 'DESIGNER SUNGLASSES' contradicts the narration about a bomber jacket.",
-   "458.45: Text 'GLOSSY SMARTWATCH BOX' contradicts the narration about a jacket.",
-   "562.25: Text 'BALANCE STABILIZE FOR' is grammatically incorrect.",
-   "614.15: Text '$40 vs $350' contradicts the narration about $485 and $15."
+   "253.75: The calendar displays '1998' which is irrelevant to the narrative about Julian's presentation.",
+   "326.25: The calendar displays '1998' and the text 'EVERYDAY COLLEGE STUDENTS' which contradicts the narrative about Julian's professional boardroom presentation.",
+   "398.75: The text 'THE SAVITSKY REVERSAL' and 'PART 6' are not mentioned in the provided narration.",
+   "413.75: The text 'NINETY-SECOND EXPLANATION ABOUT' is not mentioned in the provided narration.",
+   "427.75: The text '6.4 SPEECH QUALITY OF KNOWLEDGE WORKED' is not mentioned in the provided narration.",
+   "485.75: The text 'ENGINEERING DATA' is not mentioned in the provided narration."
   ]
  },
- "words": 1656,
- "minutos_de_maquina": 24.6,
+ "words": 1464,
+ "minutos_de_maquina": 20.5,
  "etapa": "publicar",
  "erro": "RuntimeError: início do upload: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:490055838391'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Video Uploa"
 }
