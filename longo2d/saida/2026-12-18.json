@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-18",
+ "canal": "Mindtrap Tales",
+ "status": "publicado",
+ "at": "2026-12-18T18:07:08+00:00",
+ "title": "Why Good Habits Secretly Lead to Bad Decisions",
+ "topic": "How good choices secretly give us permission to indulge",
+ "duration": 710.4,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "8.90: Narration describes Tom (male) in a green sweater with a salad and receipt; visual shows a woman in purple with an apple.",
+   "26.70: Narration describes Tom chopping vegetables in a kitchen; visual shows a woman in a different room.",
+   "80.10, 204.70, 471.70: Visuals show a woman in purple, contradicting the narration about Tom.",
+   "133.50: Visual shows an apple while narration describes the scent of garlic and pasta.",
+   "329.30: Subtitle mentions a 'bright yellow highlighter' but the visual shows 'THE MONTHLY AUDIT' text.",
+   "614.10: Subtitle says 'TEN,' but the visual shows 'WEEK 1'."
+  ]
+ },
+ "words": 1752,
+ "minutos_de_maquina": 48.9,
+ "video_id": "uMXOXbWvBF8",
+ "url": "https://youtu.be/uMXOXbWvBF8",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
